@@ -3,12 +3,29 @@
     <title>Beyond the Star of Bethlehem</title>
     <link href="https://beyondbeth.github.io/feed.xml" rel="self" />
     <link href="https://beyondbeth.github.io" />
-    <updated>2026-12-28T03:26:50-06:00</updated>
+    <updated>2026-12-28T05:13:11-06:00</updated>
     <author>
         <name>Amir Alizada</name>
     </author>
     <id>https://beyondbeth.github.io</id>
 
+    <entry>
+        <title>Test</title>
+        <author>
+            <name>Amir Alizada</name>
+        </author>
+        <link href="https://beyondbeth.github.io/test/"/>
+        <id>https://beyondbeth.github.io/test/</id>
+            <category term="Religion&amp;Occult"/>
+
+        <updated>2026-12-28T05:11:34-06:00</updated>
+            <summary></summary>
+        <content type="html">
+            <![CDATA[
+                <div class="post__iframe"><iframe loading="lazy" style="width: 100%; height: 750px; border: 0;" src="/media/files/flipbook.html?file=Satan Epithets Brief Report.pdf" title="Flipbook"></iframe></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>222 Hebraic Value</title>
         <author>
