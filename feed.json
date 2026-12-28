@@ -11,6 +11,21 @@
     },
     "items": [
         {
+            "id": "https://beyondbeth.github.io/fama-fraternitatis-ru/",
+            "url": "https://beyondbeth.github.io/fama-fraternitatis-ru/",
+            "title": "Fama Fraternitatis (Ru)",
+            "summary": "Translation (Eng --&gt; Russian) of Vaughan, Thomas. “FAMA FRATERNITATIS or, a DISCOVERY of the Fraternity of the Most Laudable Order of the Rosy&hellip;",
+            "content_html": "<p>Translation (Eng --&gt; Russian) of </p>\n<p class=\"MsoNoSpacing\"><span style=\"font-size: 12.0pt; mso-bidi-font-size: 11.0pt; font-family: 'Cambria',serif;\">Vaughan, Thomas. “FAMA FRATERNITATIS or, a DISCOVERY of the Fraternity of the <span style=\"mso-tab-count: 1;\"> </span>Most Laudable Order of the Rosy Cross.” <i>Rosicrucian Digest</i>, no. 1, Nov. 2004, pp. <span style=\"mso-tab-count: 1;\">    </span>14–20. </span></p>\n<p class=\"align-center\"><a href=\"https://beyondbeth.github.io/media/files/Слава Братства.pdf\">View</a></p>",
+            "author": {
+                "name": "Amir Alizada"
+            },
+            "tags": [
+                   "Translations"
+            ],
+            "date_published": "2026-12-28T16:42:33-06:00",
+            "date_modified": "2026-12-28T16:43:29-06:00"
+        },
+        {
             "id": "https://beyondbeth.github.io/octogram-model-of-a-human-creation-quran/",
             "url": "https://beyondbeth.github.io/octogram-model-of-a-human-creation-quran/",
             "title": "Octogram Model of a Human Creation (Quran)",
