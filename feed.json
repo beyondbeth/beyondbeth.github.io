@@ -11,6 +11,21 @@
     },
     "items": [
         {
+            "id": "https://beyondbeth.github.io/octogram-model-of-a-human-creation-quran/",
+            "url": "https://beyondbeth.github.io/octogram-model-of-a-human-creation-quran/",
+            "title": "Octogram Model of a Human Creation (Quran)",
+            "summary": "View",
+            "content_html": "<p class=\"align-center\"><a href=\"https://beyondbeth.github.io/media/files/two_tetrad_symbolic_model_human_creation_quran_23.pdf\">View</a></p>",
+            "author": {
+                "name": "Amir Alizada"
+            },
+            "tags": [
+                   "Religion&amp;Occult"
+            ],
+            "date_published": "2026-12-28T16:37:52-06:00",
+            "date_modified": "2026-12-28T16:37:52-06:00"
+        },
+        {
             "id": "https://beyondbeth.github.io/sigil-converter/",
             "url": "https://beyondbeth.github.io/sigil-converter/",
             "title": "Sigil Converter",

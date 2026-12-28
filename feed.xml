@@ -3,12 +3,33 @@
     <title>Beyond the Star of Bethlehem</title>
     <link href="https://beyondbeth.github.io/feed.xml" rel="self" />
     <link href="https://beyondbeth.github.io" />
-    <updated>2026-12-28T16:30:30-06:00</updated>
+    <updated>2026-12-28T16:37:52-06:00</updated>
     <author>
         <name>Amir Alizada</name>
     </author>
     <id>https://beyondbeth.github.io</id>
 
+    <entry>
+        <title>Octogram Model of a Human Creation (Quran)</title>
+        <author>
+            <name>Amir Alizada</name>
+        </author>
+        <link href="https://beyondbeth.github.io/octogram-model-of-a-human-creation-quran/"/>
+        <id>https://beyondbeth.github.io/octogram-model-of-a-human-creation-quran/</id>
+            <category term="Religion&amp;Occult"/>
+
+        <updated>2026-12-28T16:37:52-06:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    View
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p class="align-center"><a href="https://beyondbeth.github.io/media/files/two_tetrad_symbolic_model_human_creation_quran_23.pdf">View</a></p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Sigil Converter</title>
         <author>
