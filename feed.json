@@ -11,6 +11,21 @@
     },
     "items": [
         {
+            "id": "https://beyondbeth.github.io/heresy/",
+            "url": "https://beyondbeth.github.io/heresy/",
+            "title": "Heresy",
+            "summary": "View",
+            "content_html": "<p class=\"align-center\"><a href=\"https://beyondbeth.github.io/media/files/Heresy Poem.pdf\">View</a></p>",
+            "author": {
+                "name": "Amir Alizada"
+            },
+            "tags": [
+                   "Poetry"
+            ],
+            "date_published": "2026-12-28T16:46:31-06:00",
+            "date_modified": "2026-12-28T16:47:12-06:00"
+        },
+        {
             "id": "https://beyondbeth.github.io/fama-fraternitatis-ru/",
             "url": "https://beyondbeth.github.io/fama-fraternitatis-ru/",
             "title": "Fama Fraternitatis (Ru)",
