@@ -3,7 +3,7 @@
     <title>Beyond the Star of Bethlehem</title>
     <link href="https://beyondbeth.github.io/feed.xml" rel="self" />
     <link href="https://beyondbeth.github.io" />
-    <updated>2026-12-28T16:27:11-06:00</updated>
+    <updated>2026-12-28T16:30:30-06:00</updated>
     <author>
         <name>Amir Alizada</name>
     </author>
@@ -41,12 +41,9 @@
 </ul>
 <p>Additionally, the users are able to flip the results (right-to-left script).</p>
 <p>And finally the results can be exported as a .png image. </p>
-<figure class="post__image post__image--right"><img loading="lazy"  src="https://beyondbeth.github.io/media/posts/7/_G0WQk.png" alt="" width="398" height="177" sizes="(max-width: 48em) 100vw, 768px" srcset="https://beyondbeth.github.io/media/posts/7/responsive/_G0WQk-xs.png 300w ,https://beyondbeth.github.io/media/posts/7/responsive/_G0WQk-sm.png 480w ,https://beyondbeth.github.io/media/posts/7/responsive/_G0WQk-md.png 768w ,https://beyondbeth.github.io/media/posts/7/responsive/_G0WQk-lg.png 1024w ,https://beyondbeth.github.io/media/posts/7/responsive/_G0WQk-xl.png 1360w ,https://beyondbeth.github.io/media/posts/7/responsive/_G0WQk-2xl.png 1600w"></figure><a href="https://beyondbeth.itch.io/sigil-converter">Download</a> for free on itch.io</p>
+<p><a href="https://beyondbeth.itch.io/sigil-converter">Download</a> for free on itch.io</p>
 </div>
-<div> </div>
-<div> </div>
-<div> </div>
-<div class="post__iframe"><iframe loading="lazy" width="550" height="165" frameborder="0" src="https://itch.io/embed/5458107?border_width=0&amp;dark=true"><a href="https://beyondbeth.itch.io/sigil-converter">Sigil Converter by Beyond the Star of Bethlehem</a></iframe></div>
+<div class="post__iframe align-right"><iframe loading="lazy" width="550" height="165" frameborder="0" src="https://itch.io/embed/5458107?border_width=0&amp;dark=true"><a href="https://beyondbeth.itch.io/sigil-converter">Sigil Converter by Beyond the Star of Bethlehem</a></iframe></div>
 <div> </div>
             ]]>
         </content>
