@@ -3,12 +3,34 @@
     <title>Beyond the Star of Bethlehem</title>
     <link href="https://beyondbeth.github.io/feed.xml" rel="self" />
     <link href="https://beyondbeth.github.io" />
-    <updated>2026-12-28T05:42:13-06:00</updated>
+    <updated>2026-12-28T16:13:41-06:00</updated>
     <author>
         <name>Amir Alizada</name>
     </author>
     <id>https://beyondbeth.github.io</id>
 
+    <entry>
+        <title>Untitled 18+</title>
+        <author>
+            <name>Amir Alizada</name>
+        </author>
+        <link href="https://beyondbeth.github.io/untitled-18/"/>
+        <id>https://beyondbeth.github.io/untitled-18/</id>
+            <category term="Short Stories"/>
+
+        <updated>2026-12-28T16:13:23-06:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Contains mature themes. Reader discretion advised. View
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Contains mature themes. Reader discretion advised. </p>
+<p class="align-center"><a href="https://beyondbeth.github.io/media/files/Romance Story.pdf">View</a></p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Analysis of Common Epithets of Satan</title>
         <author>
