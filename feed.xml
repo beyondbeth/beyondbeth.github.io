@@ -3,7 +3,7 @@
     <title>Beyond the Star of Bethlehem</title>
     <link href="https://beyondbeth.github.io/feed.xml" rel="self" />
     <link href="https://beyondbeth.github.io" />
-    <updated>2026-12-28T16:22:37-06:00</updated>
+    <updated>2026-12-28T16:27:11-06:00</updated>
     <author>
         <name>Amir Alizada</name>
     </author>
@@ -16,15 +16,19 @@
         </author>
         <link href="https://beyondbeth.github.io/sigil-converter/"/>
         <id>https://beyondbeth.github.io/sigil-converter/</id>
+        <media:content url="https://beyondbeth.github.io/media/posts/7/Chyornyy-misticheskiy-sigil-na-belom-fone.png" medium="image" />
+            <category term="Tools"/>
 
         <updated>2026-12-28T16:20:09-06:00</updated>
             <summary type="html">
                 <![CDATA[
+                        <img src="https://beyondbeth.github.io/media/posts/7/Chyornyy-misticheskiy-sigil-na-belom-fone.png" alt="" />
                     This converter is based on Mystical Alphabets found in Greater Key of Solomon, Plate XV (The 1888/1889 English Edition, S. L. MacGregor Mathers).
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://beyondbeth.github.io/media/posts/7/Chyornyy-misticheskiy-sigil-na-belom-fone.png" class="type:primaryImage" alt="" /></p>
                 <div>
 <p>This converter is based on Mystical Alphabets found in Greater Key of Solomon, Plate XV (The 1888/1889 English Edition, S. L. MacGregor Mathers). </p>
 <p>It contains:</p>
