@@ -14,7 +14,7 @@
             "id": "https://beyondbeth.github.io/test/",
             "url": "https://beyondbeth.github.io/test/",
             "title": "Test",
-            "content_html": "<div class=\"post__iframe\"><iframe loading=\"lazy\" style=\"width: 100%; height: 750px; border: 0;\" src=\"/media/files/flipbook.html?file=Satan Epithets Brief Report.pdf\" title=\"Flipbook\"></iframe></div>",
+            "content_html": "<div class=\"post__iframe\"><iframe loading=\"lazy\" style=\"width: 100%; height: 750px; border: 0;\" src=\"/media/files/flipbook.html?file=SatanEpithetsBriefReport.pdf\" title=\"Flipbook\"></iframe></div>",
             "author": {
                 "name": "Amir Alizada"
             },
@@ -22,7 +22,7 @@
                    "Religion&amp;Occult"
             ],
             "date_published": "2026-12-28T05:11:34-06:00",
-            "date_modified": "2026-12-28T05:13:11-06:00"
+            "date_modified": "2026-12-28T05:23:20-06:00"
         },
         {
             "id": "https://beyondbeth.github.io/222-hebraic-value/",
