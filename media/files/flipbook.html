@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flipbook</title>
+<style>
+  body { margin: 0; background: #525659; font-family: Arial, sans-serif; text-align: center; color: #fff; }
+  #stage { max-width: 900px; margin: 0 auto; padding: 24px 20px 70px; }
+  #book { filter: drop-shadow(0 18px 22px rgba(0,0,0,.35)); }
+  .pg { position: relative; background: #fff; overflow: hidden; }
+  .pg img { width: 100%; height: 100%; display: block; }
+  .pg a { position: absolute; z-index: 5; }
+  #bar { position: fixed; left: 0; right: 0; bottom: 0; background: #323639; padding: 8px; z-index: 20; }
+  button { background: none; color: #fff; border: 0; border-radius: 4px; padding: 6px 16px; font: inherit; cursor: pointer; }
+  button:hover { background: #4a4e51; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <p id="status">Opening the book…</p>
+  <div id="book"></div>
+</div>
+<div id="bar"><button id="prev">‹ Previous</button><span id="count"></span><button id="next">Next ›</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script>
+(async function () {
+  const status = document.getElementById('status');
+  try {
+    const name = new URLSearchParams(location.search).get('file');
+    const url = new URL(name, location.href);
+    if (!name || url.origin !== location.origin) throw new Error('No PDF named');
+    pdfjsLib.GlobalWorkerOptions.workerSrc =
+      'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    const pdf = await pdfjsLib.getDocument({ url: url.href, isEvalSupported: false }).promise;
+    const sheets = [];
+    let width, height;
+    for (let i = 1; i <= pdf.numPages; i++) {
+      status.textContent = 'Preparing page ' + i + ' of ' + pdf.numPages + '…';
+      const page = await pdf.getPage(i);
+      const view = page.getViewport({ scale: 2 });
+      const canvas = document.createElement('canvas');
+      canvas.width = view.width;
+      canvas.height = view.height;
+      await page.render({ canvasContext: canvas.getContext('2d'), viewport: view }).promise;
+      if (i === 1) { width = view.width / 2; height = view.height / 2; }
+      const sheet = document.createElement('div');
+      sheet.className = 'pg';
+      const img = document.createElement('img');
+      img.src = canvas.toDataURL('image/jpeg', 0.9);
+      img.alt = 'Page ' + i;
+      sheet.appendChild(img);
+      for (const note of await page.getAnnotations()) {
+        if (!note.url || !/^(https?:|mailto:)/i.test(note.url)) continue;
+        const [x1, y1, x2, y2] = view.convertToViewportRectangle(note.rect);
+        const a = document.createElement('a');
+        a.href = note.url;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.title = note.url;
+        a.style.left = (Math.min(x1, x2) / view.width * 100) + '%';
+        a.style.top = (Math.min(y1, y2) / view.height * 100) + '%';
+        a.style.width = (Math.abs(x2 - x1) / view.width * 100) + '%';
+        a.style.height = (Math.abs(y2 - y1) / view.height * 100) + '%';
+        sheet.appendChild(a);
+      }
+      sheets.push(sheet);
+    }
+    const book = new St.PageFlip(document.getElementById('book'), {
+      width: Math.round(width), height: Math.round(height), size: 'stretch',
+      minWidth: 280, maxWidth: 440, minHeight: 360, maxHeight: 640,
+      showCover: true, usePortrait: true, mobileScrollSupport: true
+    });
+    sheets.forEach(s => document.getElementById('book').appendChild(s));
+    book.loadFromHTML(sheets);
+    document.getElementById('prev').onclick = () => book.flipPrev();
+    document.getElementById('next').onclick = () => book.flipNext();
+    const count = document.getElementById('count');
+    const show = i => count.textContent = (i + 1) + ' / ' + pdf.numPages;
+    book.on('flip', e => show(e.data));
+    show(0);
+    status.remove();
+  } catch (e) {
+    status.textContent = 'The book could not be opened. Check the PDF file name.';
+    console.error(e);
+  }
+})();
+</script>
+</body>
+</html>
