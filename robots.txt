@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://beyondbeth.github.io/sitemap.xml
