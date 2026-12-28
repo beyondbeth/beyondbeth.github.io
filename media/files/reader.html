@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reader · Beyond the Star of Bethlehem</title>
+<style>
+  body { margin: 0; background: #525659; color: #fff; font-family: Arial, sans-serif; text-align: center; }
+  header { background: #323639; padding: 12px; }
+  header a { color: #fff; }
+  .pg { position: relative; margin: 8px; background: #fff; }
+  .pg img { display: block; width: 100%; }
+  .pg a { position: absolute; }
+</style>
+</head>
+<body>
+<header><a href="#" onclick="history.back(); return false;">← Back</a></header>
+<p id="status">Loading…</p>
+<main id="pages"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(async function () {
+  const status = document.getElementById('status');
+  try {
+    const name = new URLSearchParams(location.search).get('file');
+    const url = new URL(name, location.href);
+    if (!name || url.origin !== location.origin) throw new Error('No PDF named');
+    pdfjsLib.GlobalWorkerOptions.workerSrc =
+      'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    const pdf = await pdfjsLib.getDocument({ url: url.href, isEvalSupported: false }).promise;
+    for (let i = 1; i <= pdf.numPages; i++) {
+      const page = await pdf.getPage(i);
+      const view = page.getViewport({ scale: 1400 / page.getViewport({ scale: 1 }).width });
+      const canvas = document.createElement('canvas');
+      canvas.width = view.width;
+      canvas.height = view.height;
+      await page.render({ canvasContext: canvas.getContext('2d'), viewport: view }).promise;
+      const sheet = document.createElement('div');
+      sheet.className = 'pg';
+      const img = document.createElement('img');
+      img.src = canvas.toDataURL('image/jpeg', 0.85);
+      img.alt = 'Page ' + i;
+      sheet.appendChild(img);
+      for (const note of await page.getAnnotations()) {
+        if (!note.url || !/^(https?:|mailto:)/i.test(note.url)) continue;
+        const [x1, y1, x2, y2] = view.convertToViewportRectangle(note.rect);
+        const a = document.createElement('a');
+        a.href = note.url;
+        a.style.left = (Math.min(x1, x2) / view.width * 100) + '%';
+        a.style.top = (Math.min(y1, y2) / view.height * 100) + '%';
+        a.style.width = (Math.abs(x2 - x1) / view.width * 100) + '%';
+        a.style.height = (Math.abs(y2 - y1) / view.height * 100) + '%';
+        sheet.appendChild(a);
+      }
+      document.getElementById('pages').appendChild(sheet);
+      status.textContent = i < pdf.numPages ? 'Loading page ' + (i + 1) + '…' : '';
+    }
+  } catch (e) {
+    status.textContent = 'This document could not be opened.';
+    console.error(e);
+  }
+})();
+</script>
+</body>
+</html>
