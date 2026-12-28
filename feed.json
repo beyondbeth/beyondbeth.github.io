@@ -14,8 +14,8 @@
             "id": "https://beyondbeth.github.io/test/",
             "url": "https://beyondbeth.github.io/test/",
             "title": "Analysis of Common Epithets of Satan",
-            "summary": "Open full screen",
-            "content_html": "<div class=\"post__iframe\"><iframe loading=\"lazy\" style=\"width: 100%; height: 85vh; border: 0; box-shadow: 0 16px 40px rgba(0,0,0,.3);\" src=\"/media/files/SatanEpithetsBriefReport.pdf\" title=\"Satan's epithets\"></iframe></div>\n<p><a href=\"/media/files/SatanEpithetsBriefReport.pdf\" target=\"_blank\" rel=\"noopener\">Open full screen</a></p>",
+            "summary": "View",
+            "content_html": "<p class=\"align-center\"><a href=\"https://beyondbeth.github.io/media/files/SatanEpithetsBriefReport.pdf\">View</a></p>",
             "author": {
                 "name": "Amir Alizada"
             },
@@ -23,7 +23,7 @@
                    "Religion&amp;Occult"
             ],
             "date_published": "2026-12-28T05:11:34-06:00",
-            "date_modified": "2026-12-28T05:33:53-06:00"
+            "date_modified": "2026-12-28T05:42:13-06:00"
         },
         {
             "id": "https://beyondbeth.github.io/222-hebraic-value/",

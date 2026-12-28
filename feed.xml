@@ -3,7 +3,7 @@
     <title>Beyond the Star of Bethlehem</title>
     <link href="https://beyondbeth.github.io/feed.xml" rel="self" />
     <link href="https://beyondbeth.github.io" />
-    <updated>2026-12-28T05:38:48-06:00</updated>
+    <updated>2026-12-28T05:42:13-06:00</updated>
     <author>
         <name>Amir Alizada</name>
     </author>
@@ -21,13 +21,12 @@
         <updated>2026-12-28T05:11:34-06:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Open full screen
+                    View
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                <div class="post__iframe"><iframe loading="lazy" style="width: 100%; height: 85vh; border: 0; box-shadow: 0 16px 40px rgba(0,0,0,.3);" src="/media/files/SatanEpithetsBriefReport.pdf" title="Satan's epithets"></iframe></div>
-<p><a href="/media/files/SatanEpithetsBriefReport.pdf" target="_blank" rel="noopener">Open full screen</a></p>
+                <p class="align-center"><a href="https://beyondbeth.github.io/media/files/SatanEpithetsBriefReport.pdf">View</a></p>
             ]]>
         </content>
     </entry>
